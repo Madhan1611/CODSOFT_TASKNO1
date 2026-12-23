@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Exercise at 7 AM",
+    "completed": false,
+    "created": "23 Dec 2026"
+  },
+  {
+    "id": 2,
+    "title": "Completion of task 1 (Excercise)",
+    "completed": false,
+    "created": "23 Dec 2026"
+  }
+]
